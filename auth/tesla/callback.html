@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>授权回调</title>
+<p>正在返回本机的语音助手…</p>
+<script>
+if (location.search) location.replace("http://localhost:8000/auth/tesla/callback" + location.search);
+</script>
+</html>
